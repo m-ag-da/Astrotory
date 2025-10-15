@@ -1,0 +1,98 @@
+body{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: #F0F3FF;
+    justify-content: space-between;
+    align-items: center;
+    overflow-x:hidden;
+    font-family: 'Montserrat', sans-serif;
+}
+#heading{
+    font-family: 'DM Serif Display', serif;
+    font-size: 30pt;
+    font-style:normal;
+    margin: 10px 0px 0px 0px;
+    background-color: #46265A;
+    color:#F0F3FF;
+    font-weight:400;
+    width: 95vw;
+}
+p{
+    font-size: 15pt;
+    margin-left: 40px;
+    margin-right: 20px;
+    color:#46265A;
+}
+.small_heading{
+    font-family: 'Montserrat', sans-serif;
+    color: #46265A;
+    margin-bottom: 0px;
+    padding-bottom: 0px;
+    margin-left:40px;
+    /* width: 95vw; */
+}
+#pret{
+    font-family: 'DM Serif Display', serif;
+    color: #F0F3FF;
+    width: 95vw;
+    padding:0px;
+    margin:0px;
+    font-size: 25pt;
+    background-color: #46265A;
+}
+#detalii{
+    width:95vw;
+    display: flex;
+    justify-content: space-between;
+}
+#detalii img{
+    height: 155px;
+    width: 155px;
+}
+#addtocart{
+    border-radius: 10px;
+    background-color: #F0F3FF;
+    height: 30px;
+    width: 300px;
+}
+#addtocart:hover{
+    background-color:rgb(180, 180, 215);
+    cursor: pointer;
+}
+#addtocart a {
+    color:#46265A;
+    text-decoration:none;
+    font-weight: 600;
+}
+/* FOOTER */
+footer{
+    display: flex;
+    width: 90vw;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute; 
+    bottom: 0; 
+    width: 100%;
+    padding: 10px 100px;
+}
+#f_st{
+    display: flex;
+}
+#f_st a{
+    margin: 1px 10px;
+    color: #46265A;
+    /* padding: 10px 0px 10px 50px; */
+    font-size:14pt;
+    text-decoration: none;
+}
+#f_dr p{
+    margin: 1px 10px;
+    color: #46265A;
+    /* padding: 10px 50px; */
+    font-size:14pt;
+}
+ul{
+    color:#46265A;
+    font-family:'Montserrat', sans-serif;
+}

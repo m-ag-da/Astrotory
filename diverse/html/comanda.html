@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Pay</title>
+    <link rel="stylesheet" type="text/css" href="../css/comanda.css" />
+    <link rel="stylesheet" type="text/css" href="../css/navbar.css" />
+    <link rel="stylesheet" type="text/css" href="../css/footer.css" />
+  </head>
+
+  <body>
+    <div id="nav-bar">
+      <div id="poza_nav-bar">
+        <img src="../../assets/navbar_logo.png" />
+      </div>
+      <div id="text_nav-bar">
+        <button id="home" class="navbarandfooter" role="button">
+          <a href="../html/index.html">Home</a>
+        </button>
+        <button id="toate_produsele" class="navbarandfooter" role="button">
+          <a href="../html/produse.html">Toate produsele</a>
+        </button>
+        <button id="noutati" class="navbarandfooter" role="button">
+          <a href="../html/noutati.html">Noutati</a>
+        </button>
+      </div>
+    </div>
+    <div id="smart-button-container">
+      <div style="text-align: center">
+        <div id="paypal-button-container"></div>
+      </div>
+    </div>
+    <p id="heading">Comanda acum</p>
+    <div id="centrat">
+      <form name="submit-to-google-sheet" action="submit">
+        <h2>Ai intrebari pentru noi?</h2>
+        <h3 class="formular">Nume&prenume:</h3>
+        <input name="name" type="text" placeholder="Numele tau..." />
+        <h3 class="formular">Nr telefon:</h3>
+        <input name="phone" type="number" placeholder="Nr. tau de telefon..." />
+        <h3 class="formular">E-mail:</h3>
+        <input name="email" type="email" placeholder="E-mail-ul tau..." />
+        <h3 class="formular">Ce produse doriti?</h3>
+        <input name="comanda" type="text" placeholder="Produse dorite" />
+        <button type="submit">Trimite</button>
+      </form>
+    </div>
+    <footer>
+      <div id="f_st">
+        <button class="navbarandfooter" role="button">
+          <a href="../html/dm.html">Despre noi</a>
+        </button>
+        <button class="navbarandfooter" role="button">
+          <a href="contact.html">Contact</a>
+        </button>
+      </div>
+      <div id="f_dr">
+        <p>©Astro Alchemy 2022-2024. All rights reserved.</p>
+      </div>
+    </footer>
+    <script>
+      const scriptURL =
+        "https://script.google.com/macros/s/AKfycbxe61H5B-oyaaKkx1Mn-BUArEgNJW9rv9QHKRTvWUbZRmw-eb5gnD30ci30dxNuoIJJ/exec";
+      const form = document.forms["submit-to-google-sheet"];
+
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        fetch(scriptURL, { method: "POST", body: new FormData(form) })
+          .then((response) => console.log("Success!", response))
+          .catch((error) => console.error("Error!", error.message));
+      });
+    </script>
+  </body>
+</html>

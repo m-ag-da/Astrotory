@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Montserrat:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>astrotory.ro</title>
+    <link rel="stylesheet" type="text/css" href="../css/dm-news-contact.css" />
+    <link rel="stylesheet" href="../css/navbar.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
+  </head>
+  <body>
+    <div id="nav-bar">
+      <div id="poza_nav-bar">
+        <img src="../../assets/navbar_logo.png" />
+      </div>
+      <div id="text_nav-bar">
+        <button id="home" class="navbarandfooter" role="button">
+          <a href="../html/index.html">Home</a>
+        </button>
+        <button id="toate_produsele" class="navbarandfooter" role="button">
+          <a href="../html/produse.html">Toate produsele</a>
+        </button>
+        <button id="noutati" class="navbarandfooter" role="button">
+          <a href="../html/noutati.html">Noutati</a>
+        </button>
+      </div>
+    </div>
+    <p id="heading">Contact</p>
+    <div id="centrat">
+      <form name="submit-to-google-sheet" action="submit">
+        <h2>Ai intrebari pentru noi?</h2>
+        <h3 class="formular">Nume&prenume:</h3>
+        <input name="name" type="text" placeholder="Numele tau..." />
+        <h3 class="formular">Nr telefon:</h3>
+        <input name="phone" type="number" placeholder="Nr. tau de telefon..." />
+        <h3 class="formular">E-mail:</h3>
+        <input name="email" type="email" placeholder="E-mail-ul tau..." />
+        <h3 class="formular">Cu ce te putem ajuta?</h3>
+        <input
+          name="problem"
+          type="text"
+          placeholder="Intrebari, nelamuriri etc."
+        />
+        <button type="submit">Trimite</button>
+      </form>
+    </div>
+    <div id="harta-si-detalii">
+      <div id="harta">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2783.306955290687!2d21.22635717612217!3d45.765038271080485!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4745673e3b97f80d%3A0x11a083cc87b9ed84!2sIulius%20Gardens!5e0!3m2!1sen!2sro!4v1711800932979!5m2!1sen!2sro"
+          width="600"
+          height="450"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+      <div id="detalii">
+        <h4>Ne mai gasesti aici:</h4>
+        <h3>
+          Adresă: Strada Astrală nr. 10, Timisoara, România<br />
+          Telefon: +40 31 123 4567<br />
+          E-mail: contact@astroalchemy.ro<br />
+          Website: www.astroalchemy.ro<br />
+          Pagină de Facebook: AstroAlchemy<br />
+          Pagină de Instagram: @astroalchemy_official
+        </h3>
+      </div>
+    </div>
+    <footer>
+      <div id="f_st">
+        <button class="navbarandfooter" role="button">
+          <a href="../html/dm.html">Despre noi</a>
+        </button>
+        <button class="navbarandfooter" role="button">
+          <a href="../html/contact.html">Contact</a>
+        </button>
+      </div>
+      <div id="f_dr">
+        <p>©Astro Alchemy 2022-2024. All rights reserved.</p>
+      </div>
+    </footer>
+    <script>
+      const scriptURL =
+        "https://script.google.com/macros/s/AKfycbxtAZ29mENghV7CjsEzmHZBL5Try70r25aCo0WuMl2jyLue_iRP3T4TZW2QOm0IPKPl/exec";
+      const form = document.forms["submit-to-google-sheet"];
+
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        fetch(scriptURL, { method: "POST", body: new FormData(form) })
+          .then((response) => console.log("Success!", response))
+          .catch((error) => console.error("Error!", error.message));
+      });
+    </script>
+  </body>
+</html>

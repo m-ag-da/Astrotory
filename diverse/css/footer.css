@@ -1,0 +1,26 @@
+footer{
+    display: flex;
+    width: 90vw;
+    justify-content: space-between;
+    align-items: center;
+    /* position: absolute;  */
+    bottom: 0; 
+    width: 100%;
+    padding: 10px 100px;
+}
+#f_st{
+    display: flex;
+}
+#f_st a{
+    margin: 1px 10px;
+    color: #46265A;
+    /* padding: 10px 0px 10px 50px; */
+    font-size:14pt;
+    text-decoration: none;
+}
+#f_dr p{
+    margin: 1px 10px;
+    color: #46265A;
+    /* padding: 10px 50px; */
+    font-size:14pt;
+}

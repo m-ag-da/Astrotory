@@ -1,0 +1,27 @@
+#nav-bar{
+    width: 90vw;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+#text_nav-bar{
+    display: flex;
+    flex-direction: row;
+}
+#nav-bar a{
+    font-size: 16pt;
+    color: #46265A;
+    text-decoration: none;
+}
+.navbarandfooter{
+    background: transparent;
+    margin-left: 20px;
+    border-width:0;
+    border-radius: 30px;
+    text-align: center;
+}
+.navbarandfooter:hover{
+    box-shadow: 5px 5px 5px#96989F;
+    cursor:pointer;
+}

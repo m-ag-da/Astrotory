@@ -1,0 +1,61 @@
+body {
+    height: 100%;
+    background-color: #F0F3FF;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow-x: hidden;
+    text-align: left;
+    font-family: 'Montserrat', sans-serif;
+}
+#heading{
+    font-family: 'DM Serif Display', serif;
+    font-size: 60pt;
+    font-style:normal;
+    margin: 0;
+    color: #46265A;
+}
+h2{
+    color:#46265A;
+    font-family: 'DM Serif Display', serif;
+    font-size: 30pt;
+}
+input{
+    border: 0.5px solid #46265A;
+    background-color:#F0F3FF;
+    color: #46265A;
+    height: 20px;
+    width: 400px;
+}
+.formular{
+    font-size: 12pt;
+}
+form {
+    border:1px solid#46265A;
+    padding: 0px 10px 30px 10px;
+    overflow-wrap: break-word;
+    margin: 15px;
+    margin-bottom: 30px;
+    width: 800px;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+}
+#centrat{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+form button {
+    border-radius: 10px;
+    background-color: #F0F3FF;
+    height: 30px;
+    width: 300px;
+    margin-top: 15px;
+}
+form button:hover{
+    background-color:rgb(180, 180, 215);
+    cursor: pointer;
+}
